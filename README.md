@@ -47,6 +47,7 @@ The sector is currently **moderately to highly fragmented**. While enterprise ad
 | **[Wherefour](https://wherefour.com/)** | **~$30M+** (Growth Phase Enterprise) | ~$600 / month (~$50/user/mo) | Demo Available (Custom Sandbox environment) | ERP and plant-floor lot tracking software for lot genealogy, inventory control, and food safety compliance. 🏭 |
 | **[Parsyl](https://www.parsyl.com/)** | **~$50M+** (Venture Backed) | ~$300 / month (Hardware + Platform starter) | 30-Day Risk Pilot (Hardware sensor test kit) | Cold-chain monitoring and essential cargo risk management linked directly to temperature & quality data. 🌡️ |
 | **[SafeTraces](https://www.safetraces.com/)** | **~$20M+** (AgTech Specialty) | ~$1,500 / month (Diagnostic program) | No Free Tier (Includes physical marker kit & testing validation) | On-food DNA-based physical barcodes and sanitation verification for origin & safety validation. 🧬 |
+| [Pack Hygiène Restaurant](https://pack-hygiene-restaurant.fr/) | Small independent vendor (undisclosed) | See pricing on website | Free trial, no credit card required; free printable templates | Restaurant hygiene app (iPhone and web): goods-receiving records, labels, stock and temperature logs, each action dated and signed, with corrective actions and timestamped PDF export for inspections. |
 
 ---
 
